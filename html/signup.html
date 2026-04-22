@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup / Login</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+<div class="login-container">
+
+    <!-- LOGIN -->
+    <div class="form-box login">
+        <form id="loginForm">
+            <h1>Login</h1>
+
+            <div class="login-input-box">
+                <input type="email" id="loginEmail" placeholder="Email">
+            </div>
+
+            <div class="login-input-box">
+                <input type="password" id="loginPassword" placeholder="Password">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <button type="button" onclick="loginUser()" class="butn">Login</button>
+        </form>
+    </div>
+
+
+    <!-- SIGNUP -->
+    <div class="form-box register">
+        <form id="signupForm">
+            <h1>Registration</h1>
+
+            <div class="login-input-box">
+                <input type="text" id="signupName" placeholder="Name">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="login-input-box">
+                <input type="email" id="signupEmail" placeholder="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div class="login-input-box">
+                <input type="password" id="signupPassword" placeholder="Password" minlength="6">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+
+            <div class="login-input-box">
+                <select id="signupRole">
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                </select>
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <button type="button" onclick="signupUser(event)">Signup</button>
+
+        </form>
+    </div>
+
+
+    <!-- TOGGLE -->
+    <div class="toggle-box">
+        <div class="toggle-panel toggle-left">
+            <h1>Hello, Welcome!</h1>
+            <p>Don't have an account?</p>
+            <button type="button" class="butn register-btn">Register</button>
+            <button type="button" class="go-back-btn" onclick="history.back()">← Go Back</button>
+        </div>
+
+        <div class="toggle-panel toggle-right">
+            <h1>Welcome Back!</h1>
+            <p>Already have an account?</p>
+            <button type="button" class="butn login-btn">Login</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

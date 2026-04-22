@@ -1,0 +1,32 @@
+# .gitignore for PHP Event Management Project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependencies
+vendor/
+node_modules/
+
+# Local env
+*.env
+database/config.php
+php/config/db.php
+php/config/brevo_config.php
+php/tcpdf/config/*
+event_database.sql
+
+# Receipts
+php/receipts/*.pdf
+
+# IDE
+.idea
+.vscode/settings.json*
+
+# Temp
+tmp/
+cache/
+
